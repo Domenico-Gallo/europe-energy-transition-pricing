@@ -3,11 +3,9 @@
 Interactive multi-dashboard Tableau Public portfolio analyzing renewable growth, electrification, demand/generation balance, and electricity generation mix across Europe.
 
 ## Tableau Public & Project Files
-- **Live Dashboard — Executive Overview:** https://public.tableau.com/views/EuropeanEnergyTransition_17981338782250/ExecutiveOverview?:language=en-GB&:display_count=n&:origin=viz_share_link
-- **Live Dashboard — Electrification, Demand & Renewables:** *add second view link when available*
-- **Live Dashboard — Generation Mix & Fuel Matrix:** https://public.tableau.com/views/EuropeanEnergyTransition_17981338782250/GenerationMixFuelMatrix?:language=en-GB&:display_count=n&:origin=viz_share_link
+- **Interactive Dashboard (Tableau Public):** https://public.tableau.com/views/EuropeanEnergyTransition_17981338782250/ExecutiveOverview?:language=en-GB&:display_count=n&:origin=viz_share_link
 - **Analytical Report:** [Read the Full Analytical Report](REPORT.md)
-- **Data Note:** Cleaned CSV extracts (`vw_country_year_summary.csv` and `fact_generation_by_source.csv`) are kept under `data/` when within repository limits; SQL views and scripts sit in `sql/` and `scripts/`.
+- **Data Note:** Cleaned CSV extracts (`vw_country_year_summary.csv` and `fact_generation_by_source.csv`) are organized under `data/` (within repository limits); SQL views sit in `sql/`.
 
 ## Dashboard Previews
 
@@ -33,5 +31,4 @@ Interactive multi-dashboard Tableau Public portfolio analyzing renewable growth,
 ├── 02_Electrification, Demand & Renewables.png
 ├── 03_Generation Mix & Fuel Matrix.png
 ├── data/
-├── scripts/
 └── sql/

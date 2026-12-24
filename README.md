@@ -7,18 +7,18 @@ Interactive multi-dashboard Tableau Public portfolio analyzing renewable growth,
 - **Live Dashboard — Electrification, Demand & Renewables:** *add second view link when available*
 - **Live Dashboard — Generation Mix & Fuel Matrix:** https://public.tableau.com/views/EuropeanEnergyTransition_17981338782250/GenerationMixFuelMatrix?:language=en-GB&:display_count=n&:origin=viz_share_link
 - **Analytical Report:** [Read the Full Analytical Report](REPORT.md)
-- **Data Note:** Cleaned CSV extracts (`vw_country_year_summary.csv` and `fact_generation_by_source.csv`) are documented under `data/clean/` when within repository limits; SQL/ETL definitions sit in `sql/`.
+- **Data Note:** Cleaned CSV extracts (`vw_country_year_summary.csv` and `fact_generation_by_source.csv`) are kept under `data/` when within repository limits; SQL views and scripts sit in `sql/` and `scripts/`.
 
 ## Dashboard Previews
 
 ### 01. Executive Overview
-![Executive Overview](assets/dashboard_1.png)
+![Executive Overview](01_Executive%20Overview.png)
 
 ### 02. Electrification, Demand & Renewables
-![Electrification, Demand & Renewables](assets/dashboard_2.png)
+![Electrification, Demand & Renewables](02_Electrification%2C%20Demand%20%26%20Renewables.png)
 
 ### 03. Generation Mix & Fuel Matrix
-![Generation Mix & Fuel Matrix](assets/dashboard_3.png)
+![Generation Mix & Fuel Matrix](03_Generation%20Mix%20%26%20Fuel%20Matrix.png)
 
 ## Data Model & Methodology
 - `vw_country_year_summary.csv`: country-year aggregates for renewables, emissions, electrification, consumption, and total generation.
@@ -29,13 +29,9 @@ Interactive multi-dashboard Tableau Public portfolio analyzing renewable growth,
 ```text
 ├── README.md
 ├── REPORT.md
-├── .gitignore
-├── assets/
-│   ├── dashboard_1.png
-│   ├── dashboard_2.png
-│   └── dashboard_3.png
+├── 01_Executive Overview.png
+├── 02_Electrification, Demand & Renewables.png
+├── 03_Generation Mix & Fuel Matrix.png
 ├── data/
-│   └── clean/
-│       ├── vw_country_year_summary.csv
-│       └── fact_generation_by_source.csv
+├── scripts/
 └── sql/
